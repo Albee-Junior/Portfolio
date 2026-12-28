@@ -34,8 +34,12 @@ A hand-built personal portfolio for Albert Amedzi, a 20-year-old developer learn
 ```text
 .
 ├── index.html
-├── style.css
-├── script.js
+├── styles
+        ├── styles.css
+        ├── coming-soon.css
+├── scripts
+        ├── script.js
+        ├── coming-soon.js
 └── README.md # This file
 ```
 
