@@ -1,0 +1,987 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#070A10" />
+    <title>Albert Amedzi — Fullstack Developer in Progress</title>
+    <meta
+      name="description"
+      content="Albert Amedzi — 20-year-old developer learning fullstack. JavaScript, TypeScript, React, Node.js, Tailwind CSS today; Express, REST APIs, SQL, PostgreSQL, Docker and DSA in progress."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ============ NAV ============ -->
+    <header class="nav" id="nav">
+      <div class="nav__inner">
+        <a class="brand" href="#top" aria-label="Albert Amedzi home">
+          <span class="brand__mark" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </span>
+          <span class="brand__text">
+            <strong>Albert Amedzi</strong>
+            <span>Fullstack in progress</span>
+          </span>
+        </a>
+
+        <nav class="nav__links" id="navLinks" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#journey">Journey</a>
+          <a href="#contact">Contact</a>
+          <a href="#contact" class="btn btn--primary btn--sm nav__cta"
+            >Let's talk</a
+          >
+        </nav>
+
+        <div class="nav__actions">
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            type="button"
+            aria-label="Switch colour theme"
+          >
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2m0 16v2m-10-10h2m16 0h2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"
+              />
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z" />
+            </svg>
+          </button>
+
+          <button
+            class="nav__toggle"
+            id="navToggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="navLinks"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============ HERO ============ -->
+      <section class="hero" id="top">
+        <div class="container">
+          <div class="hero__grid">
+            <div class="hero__inner">
+              <span class="eyebrow"
+                >Open to internships &amp; junior roles</span
+              >
+              <h1 class="hero__title">Hi, I'm <em>Albert Amedzi.</em></h1>
+              <p class="hero__sub">
+                A 20-year-old developer learning to build for the web — from the
+                first
+                <code class="mono">&lt;html&gt;</code> tag to APIs, databases
+                and everything in between. I work with JavaScript, TypeScript,
+                React and Node.js, and I'm currently going deep on the backend.
+              </p>
+
+              <div class="hero__chips">
+                <span class="chip">HTML</span>
+                <span class="chip">CSS</span>
+                <span class="chip">JavaScript</span>
+                <span class="chip">TypeScript</span>
+                <span class="chip">React</span>
+                <span class="chip">Node.js</span>
+                <span class="chip">Tailwind CSS</span>
+                <span class="chip chip--more">+ 8 in progress</span>
+              </div>
+
+              <div class="hero__actions">
+                <a href="#projects" class="btn btn--primary">See my projects</a>
+                <a href="#contact" class="btn btn--ghost">Get in touch</a>
+              </div>
+
+              <ul class="hero__stats">
+                <li>
+                  <strong data-count="20">0</strong><span>Years old</span>
+                </li>
+                <li>
+                  <strong data-count="7">0</strong><span>Core skills</span>
+                </li>
+                <li>
+                  <strong data-count="8">0</strong><span>In progress</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="hero__visual">
+              <div class="hero__sphere-wrap">
+                <canvas
+                  class="hero__sphere"
+                  id="skillSphere"
+                  aria-hidden="true"
+                ></canvas>
+              </div>
+
+              <div class="hero__terminal" aria-hidden="true">
+                <div class="terminal__bar">
+                  <span class="dot"></span>
+                  <span class="dot"></span>
+                  <span class="dot"></span>
+                  <span class="terminal__title">albert.ts</span>
+                </div>
+                <div class="terminal__code" id="terminalLines"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TICKER ============ -->
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__track" id="tickerTrack">
+          <span class="ticker__item">HTML</span>
+          <span class="ticker__item">CSS</span>
+          <span class="ticker__item">JavaScript</span>
+          <span class="ticker__item">TypeScript</span>
+          <span class="ticker__item">React</span>
+          <span class="ticker__item">Tailwind CSS</span>
+          <span class="ticker__item">Node.js</span>
+          <span class="ticker__item">Express</span>
+          <span class="ticker__item">REST APIs</span>
+          <span class="ticker__item">SQL</span>
+          <span class="ticker__item">PostgreSQL</span>
+          <span class="ticker__item">Docker</span>
+          <span class="ticker__item">Git</span>
+          <span class="ticker__item">GitHub</span>
+          <span class="ticker__item">DSA</span>
+        </div>
+      </div>
+
+      <!-- ============ ABOUT ============ -->
+      <section class="about section-pad" id="about">
+        <div class="container">
+          <div class="about__grid">
+            <div class="about__media reveal">
+              <img
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop"
+                alt="Laptop on a desk with code on screen"
+                loading="lazy"
+                decoding="async"
+                onerror="
+                  this.onerror = null;
+                  this.removeAttribute('src');
+                  this.classList.add('img-fail');
+                "
+              />
+              <div class="about__float">
+                <div class="about__float-label">Currently learning</div>
+                <strong>Express · PostgreSQL</strong>
+                <div class="about__float-bar"><span data-fill="62"></span></div>
+              </div>
+              <div class="about__caption">
+                <div class="about__caption-avatar">AA</div>
+                <div>
+                  <strong>Albert Amedzi</strong>
+                  <span>Learning in public</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="about__content reveal" style="--d: 80ms">
+              <span class="eyebrow">About me</span>
+              <h2 class="h-section">
+                Learning in public, <em>building every day.</em>
+              </h2>
+
+              <p class="lead" style="margin-top: 18px">
+                I'm Albert — 20 years old and learning to become a fullstack
+                developer. I started with HTML and CSS, moved into JavaScript
+                and TypeScript, then React and Node.js, and now I'm working my
+                way through the backend: Express, REST APIs, SQL and PostgreSQL.
+              </p>
+
+              <p class="lead">
+                I won't pretend I've mastered everything on my list. Some of it
+                is still very much in progress — and that's the point. I'd
+                rather show what I'm building than claim what I know.
+              </p>
+
+              <ul class="about__list">
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg>
+                  Building small full-stack apps end to end
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg>
+                  Getting comfortable with APIs, SQL and databases
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg>
+                  Writing cleaner, simpler code every single day
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SKILLS ============ -->
+      <section class="skills section-pad" id="skills">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Skills</span>
+            <h2 class="h-section">
+              What I work with — <em>and what's still growing.</em>
+            </h2>
+            <p class="lead">
+              Honest labels only. <strong>Confident</strong> means I use it
+              daily. <strong>Learning</strong> means I'm actively studying it
+              and still improving.
+            </p>
+          </div>
+
+          <div class="skills__grid">
+            <article class="skill-group reveal" style="--d: 0ms">
+              <div class="skill-group__head">
+                <h3>Core</h3>
+                <span class="skill-group__tag">Confident</span>
+              </div>
+              <div class="skill">
+                <div class="skill__top">
+                  <span class="skill__name">HTML</span
+                  ><span class="skill__level">88%</span>
+                </div>
+                <div class="skill__bar">
+                  <span class="skill__fill" data-level="88"></span>
+                </div>
+              </div>
+              <div class="skill">
+                <div class="skill__top">
+                  <span class="skill__name">CSS</span
+                  ><span class="skill__level">85%</span>
+                </div>
+                <div class="skill__bar">
+                  <span class="skill__fill" data-level="85"></span>
+                </div>
+              </div>
+              <div class="skill">
+                <div class="skill__top">
+                  <span class="skill__name">JavaScript</span
+                  ><span class="skill__level">80%</span>
+                </div>
+                <div class="skill__bar">
+                  <span class="skill__fill" data-level="80"></span>
+                </div>
+              </div>
+              <div class="skill">
+                <div class="skill__top">
+                  <span class="skill__name">TypeScript</span
+                  ><span class="skill__level">58%</span>
+                </div>
+                <div class="skill__bar">
+                  <span class="skill__fill" data-level="58"></span>
+                </div>
+              </div>
+              <div class="skill">
+                <div class="skill__top">
+                  <span class="skill__name">React</span
+                  ><span class="skill__level">72%</span>
+                </div>
+                <div class="skill__bar">
+                  <span class="skill__fill" data-level="72"></span>
+                </div>
+              </div>
+              <div class="skill">
+                <div class="skill__top">
+                  <span class="skill__name">Tailwind CSS</span
+                  ><span class="skill__level">64%</span>
+                </div>
+                <div class="skill__bar">
+                  <span class="skill__fill" data-level="64"></span>
+                </div>
+              </div>
+              <div class="skill">
+                <div class="skill__top">
+                  <span class="skill__name">Node.js</span
+                  ><span class="skill__level">68%</span>
+                </div>
+                <div class="skill__bar">
+                  <span class="skill__fill" data-level="68"></span>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="skill-group skill-group--learning reveal"
+              style="--d: 80ms"
+            >
+              <div class="skill-group__head">
+                <h3>Backend &amp; data</h3>
+                <span class="skill-group__tag skill-group__tag--learning"
+                  >Learning</span
+                >
+              </div>
+              <div class="skill">
+                <div class="skill__top">
+                  <span class="skill__name">Express</span
+                  ><span class="skill__level">48%</span>
+                </div>
+                <div class="skill__bar">
+                  <span class="skill__fill" data-level="48"></span>
+                </div>
+              </div>
+              <div class="skill">
+                <div class="skill__top">
+                  <span class="skill__name">REST API</span
+                  ><span class="skill__level">45%</span>
+                </div>
+                <div class="skill__bar">
+                  <span class="skill__fill" data-level="45"></span>
+                </div>
+              </div>
+              <div class="skill">
+                <div class="skill__top">
+                  <span class="skill__name">SQL</span
+                  ><span class="skill__level">42%</span>
+                </div>
+                <div class="skill__bar">
+                  <span class="skill__fill" data-level="42"></span>
+                </div>
+              </div>
+              <div class="skill">
+                <div class="skill__top">
+                  <span class="skill__name">PostgreSQL</span
+                  ><span class="skill__level">38%</span>
+                </div>
+                <div class="skill__bar">
+                  <span class="skill__fill" data-level="38"></span>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="skill-group skill-group--learning reveal"
+              style="--d: 160ms"
+            >
+              <div class="skill-group__head">
+                <h3>Tools &amp; practice</h3>
+                <span class="skill-group__tag skill-group__tag--learning"
+                  >Learning</span
+                >
+              </div>
+              <div class="skill">
+                <div class="skill__top">
+                  <span class="skill__name">Git</span
+                  ><span class="skill__level">55%</span>
+                </div>
+                <div class="skill__bar">
+                  <span class="skill__fill" data-level="55"></span>
+                </div>
+              </div>
+              <div class="skill">
+                <div class="skill__top">
+                  <span class="skill__name">GitHub</span
+                  ><span class="skill__level">50%</span>
+                </div>
+                <div class="skill__bar">
+                  <span class="skill__fill" data-level="50"></span>
+                </div>
+              </div>
+              <div class="skill">
+                <div class="skill__top">
+                  <span class="skill__name">Docker</span
+                  ><span class="skill__level">25%</span>
+                </div>
+                <div class="skill__bar">
+                  <span class="skill__fill" data-level="25"></span>
+                </div>
+              </div>
+              <div class="skill">
+                <div class="skill__top">
+                  <span class="skill__name"
+                    >Data structures &amp; algorithms</span
+                  ><span class="skill__level">30%</span>
+                </div>
+                <div class="skill__bar">
+                  <span class="skill__fill" data-level="30"></span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PROJECTS ============ -->
+      <section class="projects section-pad" id="projects">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Projects</span>
+            <h2 class="h-section">Things I'm <em>building right now.</em></h2>
+            <p class="lead">
+              Small, real projects I use to practise the stack. Some are
+              shipped, some are in progress — all of them are honest about where
+              they stand.
+            </p>
+          </div>
+
+          <div class="projects__grid">
+            <!-- Project 1 -->
+            <article class="project reveal" style="--d: 0ms">
+              <div class="project__media">
+                <img
+                  src="https://images.unsplash.com/photo-1551650975-87deedd944c3?q=80&w=1200&auto=format&fit=crop"
+                  alt="Developer workspace with code on a screen"
+                  loading="lazy"
+                  decoding="async"
+                  onerror="
+                    this.onerror = null;
+                    this.removeAttribute('src');
+                    this.classList.add('img-fail');
+                  "
+                />
+                <span class="project__status project__status--building"
+                  >Building</span
+                >
+              </div>
+              <div class="project__body">
+                <h3>TaskFlow</h3>
+                <p>
+                  A React + TypeScript task manager with a Node.js API, styled
+                  with Tailwind CSS. Practising state, routing, components and
+                  CRUD — the whole loop from UI to server.
+                </p>
+                <div class="project__tags">
+                  <span class="project__tag">React</span>
+                  <span class="project__tag">TypeScript</span>
+                  <span class="project__tag">Tailwind CSS</span>
+                  <span class="project__tag">Node.js</span>
+                  <span class="project__tag">REST</span>
+                </div>
+                <a
+                  class="project__link"
+                  href="#"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  View project
+                  <svg viewBox="0 0 24 24">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="project reveal" style="--d: 80ms">
+              <div class="project__media">
+                <img
+                  src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1200&auto=format&fit=crop"
+                  alt="Code on a dark screen"
+                  loading="lazy"
+                  decoding="async"
+                  onerror="
+                    this.onerror = null;
+                    this.removeAttribute('src');
+                    this.classList.add('img-fail');
+                  "
+                />
+                <span class="project__status project__status--progress"
+                  >In progress</span
+                >
+              </div>
+              <div class="project__body">
+                <h3>DevNotes API</h3>
+                <p>
+                  A REST API for developer notes — Express routes written in
+                  TypeScript, a SQL schema and a PostgreSQL database. My main
+                  backend practice project.
+                </p>
+                <div class="project__tags">
+                  <span class="project__tag">Express</span>
+                  <span class="project__tag">TypeScript</span>
+                  <span class="project__tag">PostgreSQL</span>
+                  <span class="project__tag">REST API</span>
+                </div>
+                <a
+                  class="project__link"
+                  href="#"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  View project
+                  <svg viewBox="0 0 24 24">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="project reveal" style="--d: 160ms">
+              <div class="project__media">
+                <img
+                  src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=80&w=1200&auto=format&fit=crop"
+                  alt="Lines of code on a monitor"
+                  loading="lazy"
+                  decoding="async"
+                  onerror="
+                    this.onerror = null;
+                    this.removeAttribute('src');
+                    this.classList.add('img-fail');
+                  "
+                />
+                <span class="project__status project__status--shipped"
+                  >Shipped</span
+                >
+              </div>
+              <div class="project__body">
+                <h3>Portfolio v1</h3>
+                <p>
+                  This site. Hand-built with HTML, CSS and vanilla JavaScript —
+                  no frameworks, no build step, just the fundamentals.
+                </p>
+                <div class="project__tags">
+                  <span class="project__tag">HTML</span>
+                  <span class="project__tag">CSS</span>
+                  <span class="project__tag">JavaScript</span>
+                </div>
+                <a
+                  class="project__link"
+                  href="#"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  View project
+                  <svg viewBox="0 0 24 24">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Project 4 — placeholder project -->
+            <article class="project reveal" style="--d: 240ms">
+              <div class="project__media">
+                <img
+                  src="https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?q=80&w=1200&auto=format&fit=crop"
+                  alt="Code editor with JavaScript and TypeScript"
+                  loading="lazy"
+                  decoding="async"
+                  onerror="
+                    this.onerror = null;
+                    this.removeAttribute('src');
+                    this.classList.add('img-fail');
+                  "
+                />
+                <span class="project__status project__status--progress"
+                  >Planned</span
+                >
+              </div>
+              <div class="project__body">
+                <h3>Docker Playground</h3>
+                <p>
+                  A small collection of Dockerised Node.js services written in
+                  TypeScript to learn containers, networking and deployment
+                  basics without overcomplicating things.
+                </p>
+                <div class="project__tags">
+                  <span class="project__tag">Docker</span>
+                  <span class="project__tag">Node.js</span>
+                  <span class="project__tag">TypeScript</span>
+                  <span class="project__tag">DevOps</span>
+                </div>
+                <a
+                  class="project__link"
+                  href="#"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  View project
+                  <svg viewBox="0 0 24 24">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ JOURNEY ============ -->
+      <section class="journey section-pad" id="journey">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Journey</span>
+            <h2 class="h-section">
+              The path so far, <em>in honest steps.</em>
+            </h2>
+          </div>
+
+          <ol class="journey__list">
+            <li class="journey__item reveal" style="--d: 0ms">
+              <span class="journey__dot" aria-hidden="true"></span>
+              <div class="journey__date">2024 · The beginning</div>
+              <h3>HTML &amp; CSS</h3>
+              <p>
+                First layouts, first broken flexboxes, first time a page
+                actually looked like I imagined it. Learned that structure and
+                spacing are most of the work.
+              </p>
+            </li>
+
+            <li class="journey__item reveal" style="--d: 60ms">
+              <span class="journey__dot" aria-hidden="true"></span>
+              <div class="journey__date">2024 · JavaScript</div>
+              <h3>Making pages think</h3>
+              <p>
+                Variables, functions, the DOM, events and async. The moment I
+                understood callbacks and promises, the whole web started to make
+                sense.
+              </p>
+            </li>
+
+            <li class="journey__item reveal" style="--d: 120ms">
+              <span class="journey__dot" aria-hidden="true"></span>
+              <div class="journey__date">
+                Late 2024 · TypeScript, React &amp; Node.js
+              </div>
+              <h3>From components to servers</h3>
+              <p>
+                React taught me to think in components and state, TypeScript
+                taught me to think in types and contracts, and Node.js taught me
+                that JavaScript runs on both sides — and that a server is just
+                another program.
+              </p>
+            </li>
+
+            <li class="journey__item reveal" style="--d: 180ms">
+              <span class="journey__dot" aria-hidden="true"></span>
+              <div class="journey__date">2025 · Going backend</div>
+              <h3>Express, REST, SQL &amp; PostgreSQL</h3>
+              <p>
+                Learning how data really moves: routes and middleware in
+                Express, proper REST design, and writing SQL that actually does
+                what I mean.
+              </p>
+            </li>
+
+            <li class="journey__item is-current reveal" style="--d: 240ms">
+              <span class="journey__dot" aria-hidden="true"></span>
+              <div class="journey__date">Now · Deepening</div>
+              <h3>Docker, Git workflows &amp; DSA</h3>
+              <p>
+                Getting comfortable with containers, cleaner Git and GitHub
+                habits, and practicing data structures and algorithms to think
+                more clearly about code.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ============ PRACTICE LOG ============ -->
+      <section class="log section-pad" id="log">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Practice log</span>
+            <h2 class="h-section">Twelve weeks of <em>showing up.</em></h2>
+            <p class="lead">
+              A snapshot of study days — the less glamorous part of learning
+              that actually matters.
+            </p>
+          </div>
+
+          <div class="log__card reveal">
+            <div class="log__head">
+              <h3>Study activity</h3>
+              <span>Last 12 weeks</span>
+            </div>
+
+            <div
+              class="log__grid"
+              id="logGrid"
+              aria-label="Study activity grid, last 12 weeks"
+            ></div>
+
+            <div class="log__legend">
+              <span class="log__legend-label">Less</span>
+              <span class="log__scale" aria-hidden="true">
+                <i></i><i></i><i></i><i></i><i></i>
+              </span>
+              <span class="log__legend-label">More</span>
+            </div>
+
+            <p class="log__note">
+              <strong>Why this is here:</strong> consistency beats intensity.
+              Some days are two hours, some are twenty minutes — but the goal is
+              to touch code every day.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section class="contact section-pad" id="contact">
+        <div class="container">
+          <div class="contact__grid">
+            <div class="contact__content reveal">
+              <span class="eyebrow">Contact</span>
+              <h2 class="h-section">
+                Let's build <em>something together.</em>
+              </h2>
+
+              <p class="lead" style="margin-top: 18px">
+                Open to internships, junior roles and collaborations. If you're
+                hiring, mentoring, or learning too — say hi. I reply within a
+                day.
+              </p>
+
+              <div class="contact__links">
+                <a
+                  class="contact__link"
+                  href="https://wa.me/23355661872"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <span class="contact__link-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <strong>WhatsApp</strong>
+                    <span>+233 55 661 872</span>
+                  </span>
+                </a>
+
+                <a
+                  class="contact__link"
+                  href="mailto:albertamedzi646@email.com"
+                >
+                  <span class="contact__link-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <rect x="2" y="4" width="20" height="16" rx="2" />
+                      <path d="M22 6l-10 7L2 6" />
+                    </svg>
+                  </span>
+                  <span>
+                    <strong>Email</strong>
+                    <span>albertamedzi646@email.com</span>
+                  </span>
+                </a>
+
+                <a
+                  class="contact__link"
+                  href="https://github.com/"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <span class="contact__link-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77 5.44 5.44 0 003.5 8.55c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"
+                      />
+                    </svg>
+                  </span>
+                  <span>
+                    <strong>GitHub</strong>
+                    <span>github.com/albertamedzi</span>
+                  </span>
+                </a>
+
+                <a
+                  class="contact__link"
+                  href="https://www.linkedin.com/in/albert-amedzi-92a363343/"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  <span class="contact__link-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6z"
+                      />
+                      <rect x="2" y="9" width="4" height="12" />
+                      <circle cx="4" cy="4" r="2" />
+                    </svg>
+                  </span>
+                  <span>
+                    <strong>LinkedIn</strong>
+                    <span
+                      >https://www.linkedin.com/in/albert-amedzi-92a363343/</span
+                    >
+                  </span>
+                </a>
+              </div>
+            </div>
+
+            <form
+              class="contact-form reveal"
+              id="contactForm"
+              novalidate
+              style="--d: 80ms"
+            >
+              <div class="field">
+                <label for="cfName">Your name</label>
+                <input
+                  type="text"
+                  id="cfName"
+                  name="name"
+                  placeholder="Ada Lovelace"
+                  autocomplete="name"
+                  required
+                />
+                <div class="err" id="errName">Please enter your name.</div>
+              </div>
+
+              <div class="field">
+                <label for="cfEmail">Email</label>
+                <input
+                  type="email"
+                  id="cfEmail"
+                  name="email"
+                  placeholder="you@company.com"
+                  autocomplete="email"
+                  required
+                />
+                <div class="err" id="errEmail">
+                  Please enter a valid email address.
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="cfMsg">Message</label>
+                <textarea
+                  id="cfMsg"
+                  name="message"
+                  placeholder="Tell me what you're building — or what you're learning."
+                  required
+                ></textarea>
+                <div class="err" id="errMsg">
+                  Please write at least 10 characters.
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn--primary btn--block">
+                Send message
+              </button>
+
+              <div class="contact-form__success" id="cfSuccess">
+                ✓ Message sent — I'll reply within 24 hours.
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__top">
+          <div class="footer__brand">
+            <a class="brand" href="#top">
+              <span class="brand__mark" aria-hidden="true">
+                <span></span><span></span><span></span><span></span>
+              </span>
+              <span class="brand__text">
+                <strong>Albert Amedzi</strong>
+                <span>Fullstack in progress</span>
+              </span>
+            </a>
+            <p>
+              Built by hand with HTML, CSS and vanilla JavaScript — no
+              frameworks, no build step, just the fundamentals.
+            </p>
+          </div>
+
+          <div>
+            <h4>Sections</h4>
+            <ul>
+              <li><a href="#about">About</a></li>
+              <li><a href="#skills">Skills</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#journey">Journey</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Contact</h4>
+            <ul>
+              <li><a href="#contact">Send a message</a></li>
+              <li>
+                <a
+                  href="https://wa.me/23355661872"
+                  target="_blank"
+                  rel="noopener"
+                  >WhatsApp</a
+                >
+              </li>
+              <li><a href="mailto:albertamedzi646@email.com">Email</a></li>
+              <li>
+                <a
+                  href="https://github.com/Albee-Junior"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <span>© 2025 Albert Amedzi. Still learning, still building.</span>
+          <span class="footer__note">Photography via Unsplash</span>
+          <div class="footer__social">
+            <a
+              href="https://github.com/Albee-Junior"
+              target="_blank"
+              rel="noopener"
+              aria-label="GitHub"
+            >
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77 5.44 5.44 0 003.5 8.55c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"
+                />
+              </svg>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/albert-amedzi-92a363343"
+              target="_blank"
+              rel="noopener"
+              aria-label="LinkedIn"
+            >
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6z"
+                />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </a>
+            <a href="mailto:albertamedzi646@email.com" aria-label="Email">
+              <svg viewBox="0 0 24 24">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="M22 6l-10 7L2 6" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
