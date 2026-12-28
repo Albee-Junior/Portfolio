@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#070A10" />
+    <title>Albert Amedzi — Coming Soon</title>
+    <meta
+      name="description"
+      content="Albert Amedzi's portfolio is coming soon. Fullstack developer in progress — JavaScript, TypeScript, React, Node.js, Tailwind CSS. Get in touch via WhatsApp or email."
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles/coming-soon.css" />
+  </head>
+  <body>
+    <!-- ============ TOP BAR ============ -->
+    <div class="topbar">
+      <a class="brand" href="#top" aria-label="Albert Amedzi home">
+        <span class="brand__mark" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+        </span>
+        <span class="brand__text">
+          <strong>Albert Amedzi</strong>
+          <span>Fullstack in progress</span>
+        </span>
+      </a>
+
+      <button
+        class="theme-toggle"
+        id="themeToggle"
+        type="button"
+        aria-label="Switch colour theme"
+      >
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" />
+          <path
+            d="M12 2v2m0 16v2m-10-10h2m16 0h2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M4.93 19.07l1.41-1.41m11.32-11.32l1.41-1.41"
+          />
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- ============ MAIN ============ -->
+    <main class="wrap" id="top">
+      <div class="hero">
+        <span class="eyebrow reveal">Website coming soon</span>
+
+        <h1 class="title reveal" style="--d: 60ms">
+          Something good is <em>being built.</em>
+        </h1>
+
+        <p class="lead reveal" style="--d: 120ms">
+          Albert Amedzi's portfolio isn't live yet — but it's on the way. I'm
+          putting the final pieces together. In the meantime, reach out on
+          WhatsApp or email and I'll get back to you within a day.
+        </p>
+
+        <!-- Status card -->
+        <div class="status-card reveal" style="--d: 180ms">
+          <div class="status-card__head">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="status-card__title">deploy.status</span>
+          </div>
+          <div class="status-card__body">
+            <div class="status-row">
+              <span class="status-row__label">Status</span>
+              <span class="status-row__value">Building</span>
+            </div>
+            <div class="status-row">
+              <span class="status-row__label">Stage</span>
+              <span class="status-row__value status-row__value--ready"
+                >Final polish</span
+              >
+            </div>
+            <div class="progress" aria-hidden="true">
+              <span id="progressBar" data-fill="78"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="actions reveal" style="--d: 240ms">
+          <a
+            class="btn btn--primary"
+            href="https://wa.me/23355661872"
+            target="_blank"
+            rel="noopener"
+          >
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"
+              />
+            </svg>
+            Message on WhatsApp
+          </a>
+          <a class="btn btn--ghost" href="mailto:albertamedzi646@email.com">
+            <svg viewBox="0 0 24 24">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="M22 6l-10 7L2 6" />
+            </svg>
+            Send an email
+          </a>
+        </div>
+
+        <!-- Contact chips -->
+        <div class="chips reveal" style="--d: 300ms">
+          <a
+            class="chip"
+            href="https://wa.me/23355661872"
+            target="_blank"
+            rel="noopener"
+          >
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"
+              />
+            </svg>
+            +233 55 661 872
+          </a>
+          <a class="chip" href="mailto:albertamedzi646@email.com">
+            <svg viewBox="0 0 24 24">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="M22 6l-10 7L2 6" />
+            </svg>
+            albertamedzi646@email.com
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+      <span>© 2025 Albert Amedzi. Still learning, still building.</span>
+      <span class="footer__note">Portfolio launching soon</span>
+    </footer>
+
+    <script src="./scripts/coming-soon.js"></script>
+  </body>
+</html>
