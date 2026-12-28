@@ -7,10 +7,12 @@
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
     <meta name="theme-color" content="#070A10" />
-    <title>Albert Amedzi — Fullstack Developer in Progress</title>
+    <title>
+      Albert Amedzi — Junior Frontend Developer | React, TypeScript & JavaScript
+    </title>
     <meta
       name="description"
-      content="Albert Amedzi — 20-year-old developer learning fullstack. JavaScript, TypeScript, React, Node.js, Tailwind CSS today; Express, REST APIs, SQL, PostgreSQL, Docker and DSA in progress."
+      content="Albert Amedzi — Junior Frontend Developer working with React, TypeScript, JavaScript and Node.js. Building responsive web apps and modern business websites. Open to junior roles and freelance work."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -21,6 +23,8 @@
     <link rel="stylesheet" href="./styles/style.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
     <!-- ============ NAV ============ -->
     <header class="nav" id="nav">
       <div class="nav__inner">
@@ -30,13 +34,14 @@
           </span>
           <span class="brand__text">
             <strong>Albert Amedzi</strong>
-            <span>Fullstack in progress</span>
+            <span>Frontend Developer</span>
           </span>
         </a>
 
         <nav class="nav__links" id="navLinks" aria-label="Main navigation">
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
+          <a href="#services">Services</a>
           <a href="#projects">Projects</a>
           <a href="#journey">Journey</a>
           <a href="#contact">Contact</a>
@@ -76,49 +81,55 @@
       </div>
     </header>
 
-    <main>
+    <main id="main">
       <!-- ============ HERO ============ -->
       <section class="hero" id="top">
         <div class="container">
           <div class="hero__grid">
             <div class="hero__inner">
               <span class="eyebrow"
-                >Open to internships &amp; junior roles</span
+                >Open to junior roles &amp; freelance work</span
               >
-              <h1 class="hero__title">Hi, I'm <em>Albert Amedzi.</em></h1>
+              <h1 class="hero__title">
+                Junior Frontend Developer <em>building for the web.</em>
+              </h1>
               <p class="hero__sub">
-                A 20-year-old developer learning to build for the web — from the
-                first
-                <code class="mono">&lt;html&gt;</code> tag to APIs, databases
-                and everything in between. I work with JavaScript, TypeScript,
-                React and Node.js, and I'm currently going deep on the backend.
+                I'm Albert — I build responsive interfaces and modern business
+                websites with
+                <strong>React, TypeScript, JavaScript</strong> and
+                <strong>Tailwind CSS</strong>, and I'm expanding into full-stack
+                with <strong>Node.js, Express and PostgreSQL</strong>. I ship
+                real projects, not just tutorials.
               </p>
 
               <div class="hero__chips">
-                <span class="chip">HTML</span>
-                <span class="chip">CSS</span>
-                <span class="chip">JavaScript</span>
-                <span class="chip">TypeScript</span>
                 <span class="chip">React</span>
-                <span class="chip">Node.js</span>
+                <span class="chip">TypeScript</span>
+                <span class="chip">JavaScript</span>
                 <span class="chip">Tailwind CSS</span>
-                <span class="chip chip--more">+ 8 in progress</span>
+                <span class="chip">Node.js</span>
+                <span class="chip chip--more">+ Backend in progress</span>
               </div>
 
               <div class="hero__actions">
-                <a href="#projects" class="btn btn--primary">See my projects</a>
-                <a href="#contact" class="btn btn--ghost">Get in touch</a>
+                <a href="#projects" class="btn btn--primary"
+                  >View live projects</a
+                >
+                <a href="#contact" class="btn btn--ghost">Hire me</a>
               </div>
 
               <ul class="hero__stats">
                 <li>
-                  <strong data-count="20">0</strong><span>Years old</span>
+                  <strong data-count="20" data-suffix="">20</strong
+                  ><span>Years old</span>
                 </li>
                 <li>
-                  <strong data-count="7">0</strong><span>Core skills</span>
+                  <strong data-count="6" data-suffix="">6</strong
+                  ><span>Shipped projects</span>
                 </li>
                 <li>
-                  <strong data-count="8">0</strong><span>In progress</span>
+                  <strong data-count="5" data-suffix="">5</strong
+                  ><span>Learning now</span>
                 </li>
               </ul>
             </div>
@@ -149,12 +160,12 @@
       <!-- ============ TICKER ============ -->
       <div class="ticker" aria-hidden="true">
         <div class="ticker__track" id="tickerTrack">
+          <span class="ticker__item">React</span>
+          <span class="ticker__item">TypeScript</span>
+          <span class="ticker__item">JavaScript</span>
+          <span class="ticker__item">Tailwind CSS</span>
           <span class="ticker__item">HTML</span>
           <span class="ticker__item">CSS</span>
-          <span class="ticker__item">JavaScript</span>
-          <span class="ticker__item">TypeScript</span>
-          <span class="ticker__item">React</span>
-          <span class="ticker__item">Tailwind CSS</span>
           <span class="ticker__item">Node.js</span>
           <span class="ticker__item">Express</span>
           <span class="ticker__item">REST APIs</span>
@@ -192,7 +203,7 @@
                 <div class="about__caption-avatar">AA</div>
                 <div>
                   <strong>Albert Amedzi</strong>
-                  <span>Learning in public</span>
+                  <span>Building in public</span>
                 </div>
               </div>
             </div>
@@ -200,36 +211,46 @@
             <div class="about__content reveal" style="--d: 80ms">
               <span class="eyebrow">About me</span>
               <h2 class="h-section">
-                Learning in public, <em>building every day.</em>
+                Frontend-first, <em>fullstack in progress.</em>
               </h2>
 
               <p class="lead" style="margin-top: 18px">
-                I'm Albert — 20 years old and learning to become a fullstack
-                developer. I started with HTML and CSS, moved into JavaScript
-                and TypeScript, then React and Node.js, and now I'm working my
-                way through the backend: Express, REST APIs, SQL and PostgreSQL.
+                I'm Albert — a 20-year-old developer focused on building clean,
+                responsive frontends with React and TypeScript. I've shipped
+                real websites for business use cases and I'm now extending that
+                into the backend with Node.js, Express, SQL and PostgreSQL.
               </p>
 
               <p class="lead">
-                I won't pretend I've mastered everything on my list. Some of it
-                is still very much in progress — and that's the point. I'd
-                rather show what I'm building than claim what I know.
+                I care about interfaces that feel right, code that's readable,
+                and projects that actually ship. If you're hiring a junior
+                frontend dev or need a website built properly — I'm ready to
+                contribute.
               </p>
 
               <ul class="about__list">
                 <li>
                   <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg>
-                  Building small full-stack apps end to end
+                  Building responsive, production-ready frontends
                 </li>
                 <li>
                   <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg>
-                  Getting comfortable with APIs, SQL and databases
+                  Comfortable with React, TypeScript, Tailwind and vanilla JS
                 </li>
                 <li>
                   <svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5" /></svg>
-                  Writing cleaner, simpler code every single day
+                  Expanding into full-stack: APIs, SQL and databases
                 </li>
               </ul>
+
+              <div class="about__cta">
+                <a href="#projects" class="btn btn--primary btn--sm"
+                  >See what I've built</a
+                >
+                <a href="#contact" class="btn btn--ghost btn--sm"
+                  >Get in touch</a
+                >
+              </div>
             </div>
           </div>
         </div>
@@ -239,86 +260,63 @@
       <section class="skills section-pad" id="skills">
         <div class="container">
           <div class="section-head reveal">
-            <span class="eyebrow">Skills</span>
+            <span class="eyebrow">Technical expertise</span>
             <h2 class="h-section">
-              What I work with — <em>and what's still growing.</em>
+              What I work with — <em>honestly labelled.</em>
             </h2>
             <p class="lead">
-              Honest labels only. <strong>Confident</strong> means I use it
-              daily. <strong>Learning</strong> means I'm actively studying it
-              and still improving.
+              <strong>Proficient</strong> = I use it comfortably and can defend
+              it in an interview. <strong>Working knowledge</strong> = I've
+              built with it and can contribute with support.
+              <strong>Currently learning</strong> = actively studying, still
+              improving.
             </p>
           </div>
 
           <div class="skills__grid">
             <article class="skill-group reveal" style="--d: 0ms">
               <div class="skill-group__head">
-                <h3>Core</h3>
-                <span class="skill-group__tag">Confident</span>
+                <h3>Frontend</h3>
+                <span class="skill-group__tag">Proficient</span>
               </div>
-              <div class="skill">
-                <div class="skill__top">
-                  <span class="skill__name">HTML</span
-                  ><span class="skill__level">88%</span>
-                </div>
-                <div class="skill__bar">
-                  <span class="skill__fill" data-level="88"></span>
-                </div>
-              </div>
-              <div class="skill">
-                <div class="skill__top">
-                  <span class="skill__name">CSS</span
-                  ><span class="skill__level">85%</span>
-                </div>
-                <div class="skill__bar">
-                  <span class="skill__fill" data-level="85"></span>
-                </div>
-              </div>
-              <div class="skill">
-                <div class="skill__top">
-                  <span class="skill__name">JavaScript</span
-                  ><span class="skill__level">80%</span>
-                </div>
-                <div class="skill__bar">
-                  <span class="skill__fill" data-level="80"></span>
-                </div>
-              </div>
-              <div class="skill">
-                <div class="skill__top">
-                  <span class="skill__name">TypeScript</span
-                  ><span class="skill__level">58%</span>
-                </div>
-                <div class="skill__bar">
-                  <span class="skill__fill" data-level="58"></span>
-                </div>
-              </div>
-              <div class="skill">
-                <div class="skill__top">
-                  <span class="skill__name">React</span
-                  ><span class="skill__level">72%</span>
-                </div>
-                <div class="skill__bar">
-                  <span class="skill__fill" data-level="72"></span>
-                </div>
-              </div>
-              <div class="skill">
-                <div class="skill__top">
-                  <span class="skill__name">Tailwind CSS</span
-                  ><span class="skill__level">64%</span>
-                </div>
-                <div class="skill__bar">
-                  <span class="skill__fill" data-level="64"></span>
-                </div>
-              </div>
-              <div class="skill">
-                <div class="skill__top">
-                  <span class="skill__name">Node.js</span
-                  ><span class="skill__level">68%</span>
-                </div>
-                <div class="skill__bar">
-                  <span class="skill__fill" data-level="68"></span>
-                </div>
-              </div>
+              <ul class="skill-list">
+                <li class="skill-item">
+                  <span class="skill-item__name">HTML</span>
+                  <span class="skill-item__badge skill-item__badge--proficient"
+                    >Proficient</span
+                  >
+                </li>
+                <li class="skill-item">
+                  <span class="skill-item__name">CSS</span>
+                  <span class="skill-item__badge skill-item__badge--proficient"
+                    >Proficient</span
+                  >
+                </li>
+                <li class="skill-item">
+                  <span class="skill-item__name">JavaScript</span>
+                  <span class="skill-item__badge skill-item__badge--proficient"
+                    >Proficient</span
+                  >
+                </li>
+                <li class="skill-item">
+                  <span class="skill-item__name">React</span>
+                  <span class="skill-item__badge skill-item__badge--working"
+                    >Working knowledge</span
+                  >
+                </li>
+                <li class="skill-item">
+                  <span class="skill-item__name">TypeScript</span>
+                  <span class="skill-item__badge skill-item__badge--working"
+                    >Working knowledge</span
+                  >
+                </li>
+                <li class="skill-item">
+                  <span class="skill-item__name">Tailwind CSS</span>
+                  <span class="skill-item__badge skill-item__badge--working"
+                    >Working knowledge</span
+                  >
+                </li>
+              </ul>
             </article>
 
             <article
@@ -331,42 +329,38 @@
                   >Learning</span
                 >
               </div>
-              <div class="skill">
-                <div class="skill__top">
-                  <span class="skill__name">Express</span
-                  ><span class="skill__level">48%</span>
-                </div>
-                <div class="skill__bar">
-                  <span class="skill__fill" data-level="48"></span>
-                </div>
-              </div>
-              <div class="skill">
-                <div class="skill__top">
-                  <span class="skill__name">REST API</span
-                  ><span class="skill__level">45%</span>
-                </div>
-                <div class="skill__bar">
-                  <span class="skill__fill" data-level="45"></span>
-                </div>
-              </div>
-              <div class="skill">
-                <div class="skill__top">
-                  <span class="skill__name">SQL</span
-                  ><span class="skill__level">42%</span>
-                </div>
-                <div class="skill__bar">
-                  <span class="skill__fill" data-level="42"></span>
-                </div>
-              </div>
-              <div class="skill">
-                <div class="skill__top">
-                  <span class="skill__name">PostgreSQL</span
-                  ><span class="skill__level">38%</span>
-                </div>
-                <div class="skill__bar">
-                  <span class="skill__fill" data-level="38"></span>
-                </div>
-              </div>
+              <ul class="skill-list">
+                <li class="skill-item">
+                  <span class="skill-item__name">Node.js</span>
+                  <span class="skill-item__badge skill-item__badge--working"
+                    >Working knowledge</span
+                  >
+                </li>
+                <li class="skill-item">
+                  <span class="skill-item__name">Express</span>
+                  <span class="skill-item__badge skill-item__badge--learning"
+                    >Learning</span
+                  >
+                </li>
+                <li class="skill-item">
+                  <span class="skill-item__name">REST API design</span>
+                  <span class="skill-item__badge skill-item__badge--learning"
+                    >Learning</span
+                  >
+                </li>
+                <li class="skill-item">
+                  <span class="skill-item__name">SQL</span>
+                  <span class="skill-item__badge skill-item__badge--learning"
+                    >Learning</span
+                  >
+                </li>
+                <li class="skill-item">
+                  <span class="skill-item__name">PostgreSQL</span>
+                  <span class="skill-item__badge skill-item__badge--learning"
+                    >Learning</span
+                  >
+                </li>
+              </ul>
             </article>
 
             <article
@@ -379,43 +373,138 @@
                   >Learning</span
                 >
               </div>
-              <div class="skill">
-                <div class="skill__top">
-                  <span class="skill__name">Git</span
-                  ><span class="skill__level">55%</span>
-                </div>
-                <div class="skill__bar">
-                  <span class="skill__fill" data-level="55"></span>
-                </div>
-              </div>
-              <div class="skill">
-                <div class="skill__top">
-                  <span class="skill__name">GitHub</span
-                  ><span class="skill__level">50%</span>
-                </div>
-                <div class="skill__bar">
-                  <span class="skill__fill" data-level="50"></span>
-                </div>
-              </div>
-              <div class="skill">
-                <div class="skill__top">
-                  <span class="skill__name">Docker</span
-                  ><span class="skill__level">25%</span>
-                </div>
-                <div class="skill__bar">
-                  <span class="skill__fill" data-level="25"></span>
-                </div>
-              </div>
-              <div class="skill">
-                <div class="skill__top">
-                  <span class="skill__name"
+              <ul class="skill-list">
+                <li class="skill-item">
+                  <span class="skill-item__name">Git</span>
+                  <span class="skill-item__badge skill-item__badge--working"
+                    >Working knowledge</span
+                  >
+                </li>
+                <li class="skill-item">
+                  <span class="skill-item__name">GitHub</span>
+                  <span class="skill-item__badge skill-item__badge--working"
+                    >Working knowledge</span
+                  >
+                </li>
+                <li class="skill-item">
+                  <span class="skill-item__name">Docker</span>
+                  <span class="skill-item__badge skill-item__badge--learning"
+                    >Learning</span
+                  >
+                </li>
+                <li class="skill-item">
+                  <span class="skill-item__name"
                     >Data structures &amp; algorithms</span
-                  ><span class="skill__level">30%</span>
-                </div>
-                <div class="skill__bar">
-                  <span class="skill__fill" data-level="30"></span>
-                </div>
+                  >
+                  <span class="skill-item__badge skill-item__badge--learning"
+                    >Learning</span
+                  >
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SERVICES ============ -->
+      <section class="services section-pad" id="services">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="eyebrow">Services</span>
+            <h2 class="h-section">What I can <em>build for you.</em></h2>
+            <p class="lead">
+              Available for freelance work alongside my learning. Clear scope,
+              clear pricing, clear delivery — no surprises.
+            </p>
+          </div>
+
+          <div class="services__grid">
+            <article class="service reveal" style="--d: 0ms">
+              <div class="service__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="2" y="3" width="20" height="14" rx="2" />
+                  <path d="M8 21h8M12 17v4" />
+                </svg>
               </div>
+              <h3>Business websites</h3>
+              <p>
+                Modern, responsive, fast-loading sites for small businesses and
+                brands. Built with semantic HTML, clean CSS and vanilla JS or
+                React.
+              </p>
+            </article>
+
+            <article class="service reveal" style="--d: 60ms">
+              <div class="service__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                  <path d="M2 17l10 5 10-5M2 12l10 5 10-5" />
+                </svg>
+              </div>
+              <h3>Landing pages</h3>
+              <p>
+                High-converting landing pages with subtle motion, clear
+                hierarchy and strong CTAs — tailored to your product or offer.
+              </p>
+            </article>
+
+            <article class="service reveal" style="--d: 120ms">
+              <div class="service__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.66 0 3-4.03 3-9s-1.34-9-3-9m0 18c-1.66 0-3-4.03-3-9s1.34-9 3-9"
+                  />
+                </svg>
+              </div>
+              <h3>Website redesigns</h3>
+              <p>
+                Take an outdated site and make it feel current — better layout,
+                better typography, better performance, mobile-first.
+              </p>
+            </article>
+
+            <article class="service reveal" style="--d: 180ms">
+              <div class="service__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"
+                  />
+                  <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8" />
+                </svg>
+              </div>
+              <h3>Responsive fixes</h3>
+              <p>
+                Broken layouts on mobile, tablets or unusual screen sizes? I'll
+                diagnose and fix without rewriting your whole codebase.
+              </p>
+            </article>
+
+            <article class="service reveal" style="--d: 240ms">
+              <div class="service__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"
+                  />
+                </svg>
+              </div>
+              <h3>Frontend improvements</h3>
+              <p>
+                Existing React or vanilla JS app? I can add features, refactor
+                components, improve accessibility and clean up styling.
+              </p>
+            </article>
+
+            <article class="service reveal" style="--d: 300ms">
+              <div class="service__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M4 17l6-6-6-6M12 19h8" />
+                </svg>
+              </div>
+              <h3>API integration</h3>
+              <p>
+                Connect your frontend to a REST API, handle loading/error states
+                properly, and wire up forms that actually work.
+              </p>
             </article>
           </div>
         </div>
@@ -425,17 +514,17 @@
       <section class="projects section-pad" id="projects">
         <div class="container">
           <div class="section-head reveal">
-            <span class="eyebrow">Projects</span>
-            <h2 class="h-section">Things I'm <em>building right now.</em></h2>
+            <span class="eyebrow">Featured work</span>
+            <h2 class="h-section">Projects I've <em>actually shipped.</em></h2>
             <p class="lead">
-              Small, real projects I use to practise the stack. Some are
-              shipped, some are in progress — all of them are honest about where
-              they stand.
+              Real work — some live, some in active development. Every entry
+              includes what the problem was, how I approached it, and where to
+              see the code.
             </p>
           </div>
 
           <div class="projects__grid">
-            <!-- Project 1 -->
+            <!-- Project 1 — TaskFlow -->
             <article class="project reveal" style="--d: 0ms">
               <div class="project__media">
                 <img
@@ -454,11 +543,17 @@
                 >
               </div>
               <div class="project__body">
+                <div class="project__meta">
+                  <span class="project__kind">Full-stack app</span>
+                </div>
                 <h3>TaskFlow</h3>
                 <p>
-                  A React + TypeScript task manager with a Node.js API, styled
-                  with Tailwind CSS. Practising state, routing, components and
-                  CRUD — the whole loop from UI to server.
+                  <strong>Problem:</strong> practise the full CRUD loop from UI
+                  to server. <strong>Build:</strong> React + TypeScript task
+                  manager with a Node.js API, Tailwind styling, client-side
+                  routing and state management.
+                  <strong>Outcome:</strong> end-to-end understanding of how
+                  frontend and backend actually talk to each other.
                 </p>
                 <div class="project__tags">
                   <span class="project__tag">React</span>
@@ -467,21 +562,36 @@
                   <span class="project__tag">Node.js</span>
                   <span class="project__tag">REST</span>
                 </div>
-                <a
-                  class="project__link"
-                  href="coming-soon.html"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  View project
-                  <svg viewBox="0 0 24 24">
-                    <path d="M5 12h14M13 6l6 6-6 6" />
-                  </svg>
-                </a>
+                <div class="project__links">
+                  <a
+                    class="project__link"
+                    href="coming-soon.html"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    View project
+                    <svg viewBox="0 0 24 24">
+                      <path d="M5 12h14M13 6l6 6-6 6" />
+                    </svg>
+                  </a>
+                  <a
+                    class="project__link project__link--ghost"
+                    href="https://github.com/Albee-Junior"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    GitHub
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77 5.44 5.44 0 003.5 8.55c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"
+                      />
+                    </svg>
+                  </a>
+                </div>
               </div>
             </article>
 
-            <!-- Project 2 -->
+            <!-- Project 2 — DevNotes API -->
             <article class="project reveal" style="--d: 80ms">
               <div class="project__media">
                 <img
@@ -500,11 +610,17 @@
                 >
               </div>
               <div class="project__body">
+                <div class="project__meta">
+                  <span class="project__kind">REST API</span>
+                </div>
                 <h3>DevNotes API</h3>
                 <p>
-                  A REST API for developer notes — Express routes written in
-                  TypeScript, a SQL schema and a PostgreSQL database. My main
-                  backend practice project.
+                  <strong>Problem:</strong> learn backend fundamentals by
+                  building something real. <strong>Build:</strong> REST API for
+                  developer notes — Express routes in TypeScript, a SQL schema
+                  and PostgreSQL persistence.
+                  <strong>Outcome:</strong> practical understanding of routing,
+                  middleware, schema design and queries.
                 </p>
                 <div class="project__tags">
                   <span class="project__tag">Express</span>
@@ -512,21 +628,36 @@
                   <span class="project__tag">PostgreSQL</span>
                   <span class="project__tag">REST API</span>
                 </div>
-                <a
-                  class="project__link"
-                  href="coming-soon.html"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  View project
-                  <svg viewBox="0 0 24 24">
-                    <path d="M5 12h14M13 6l6 6-6 6" />
-                  </svg>
-                </a>
+                <div class="project__links">
+                  <a
+                    class="project__link"
+                    href="coming-soon.html"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    View project
+                    <svg viewBox="0 0 24 24">
+                      <path d="M5 12h14M13 6l6 6-6 6" />
+                    </svg>
+                  </a>
+                  <a
+                    class="project__link project__link--ghost"
+                    href="https://github.com/Albee-Junior"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    GitHub
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77 5.44 5.44 0 003.5 8.55c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"
+                      />
+                    </svg>
+                  </a>
+                </div>
               </div>
             </article>
 
-            <!-- Project 3 -->
+            <!-- Project 3 — Portfolio v1 -->
             <article class="project reveal" style="--d: 160ms">
               <div class="project__media">
                 <img
@@ -545,31 +676,52 @@
                 >
               </div>
               <div class="project__body">
+                <div class="project__meta">
+                  <span class="project__kind">Personal site</span>
+                </div>
                 <h3>Portfolio v1</h3>
                 <p>
-                  This site. Hand-built with HTML, CSS and vanilla JavaScript —
-                  no frameworks, no build step, just the fundamentals.
+                  <strong>Problem:</strong> present real work honestly while
+                  showing growth. <strong>Build:</strong> this site — hand-built
+                  HTML, CSS and vanilla JS, no frameworks, no build step,
+                  accessible and theme-aware. <strong>Outcome:</strong> a live
+                  reference for my own code quality.
                 </p>
                 <div class="project__tags">
                   <span class="project__tag">HTML</span>
                   <span class="project__tag">CSS</span>
                   <span class="project__tag">JavaScript</span>
                 </div>
-                <a
-                  class="project__link"
-                  href="coming-soon.html"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  View project
-                  <svg viewBox="0 0 24 24">
-                    <path d="M5 12h14M13 6l6 6-6 6" />
-                  </svg>
-                </a>
+                <div class="project__links">
+                  <a
+                    class="project__link"
+                    href="coming-soon.html"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    View project
+                    <svg viewBox="0 0 24 24">
+                      <path d="M5 12h14M13 6l6 6-6 6" />
+                    </svg>
+                  </a>
+                  <a
+                    class="project__link project__link--ghost"
+                    href="https://github.com/Albee-Junior"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    GitHub
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77 5.44 5.44 0 003.5 8.55c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"
+                      />
+                    </svg>
+                  </a>
+                </div>
               </div>
             </article>
 
-            <!-- Project 4 — placeholder project -->
+            <!-- Project 4 — Docker Playground (planned, demoted) -->
             <article class="project reveal" style="--d: 240ms">
               <div class="project__media">
                 <img
@@ -588,11 +740,17 @@
                 >
               </div>
               <div class="project__body">
+                <div class="project__meta">
+                  <span class="project__kind">Dockerised services</span>
+                </div>
                 <h3>Docker Playground</h3>
                 <p>
-                  A small collection of Dockerised Node.js services written in
-                  TypeScript to learn containers, networking and deployment
-                  basics without overcomplicating things.
+                  <strong>Problem:</strong> learn containers without
+                  overcomplicating things. <strong>Build:</strong> a small
+                  collection of Dockerised Node.js services written in
+                  TypeScript — networking, volumes and deployment basics.
+                  <strong>Outcome:</strong> confidence with containers and
+                  CI-friendly setups.
                 </p>
                 <div class="project__tags">
                   <span class="project__tag">Docker</span>
@@ -600,26 +758,41 @@
                   <span class="project__tag">TypeScript</span>
                   <span class="project__tag">DevOps</span>
                 </div>
-                <a
-                  class="project__link"
-                  href="coming-soon.html"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  View project
-                  <svg viewBox="0 0 24 24">
-                    <path d="M5 12h14M13 6l6 6-6 6" />
-                  </svg>
-                </a>
+                <div class="project__links">
+                  <a
+                    class="project__link"
+                    href="coming-soon.html"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    View project
+                    <svg viewBox="0 0 24 24">
+                      <path d="M5 12h14M13 6l6 6-6 6" />
+                    </svg>
+                  </a>
+                  <a
+                    class="project__link project__link--ghost"
+                    href="https://github.com/Albee-Junior"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    GitHub
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77 5.44 5.44 0 003.5 8.55c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"
+                      />
+                    </svg>
+                  </a>
+                </div>
               </div>
             </article>
 
-            <!-- Business landing page -->
-            <article class="project reveal" style="--d: 240ms">
+            <!-- Project 5 — Vertex Business Landing Page -->
+            <article class="project reveal" style="--d: 300ms">
               <div class="project__media">
                 <img
                   src="./assets/vertex.png"
-                  alt="Code editor with JavaScript and TypeScript"
+                  alt="Vertex business landing page"
                   loading="lazy"
                   decoding="async"
                   onerror="
@@ -628,42 +801,66 @@
                     this.classList.add('img-fail');
                   "
                 />
-                <span class="project__status project__status--progress"
+                <span class="project__status project__status--shipped"
                   >Shipped</span
                 >
               </div>
               <div class="project__body">
+                <div class="project__meta">
+                  <span class="project__kind">Business landing page</span>
+                </div>
                 <h3>Vertex Business Landing Page</h3>
                 <p>
-                  A modern, animated landing page for a fictional business
-                  software product, built to show the kind of website I can
-                  create for your business.
+                  <strong>Problem:</strong> demonstrate what a modern business
+                  site looks like without a template.
+                  <strong>Build:</strong> animated, responsive landing page for
+                  a fictional business software product with scroll motion and
+                  clear CTAs. <strong>Outcome:</strong> a reference piece for
+                  client conversations.
                 </p>
                 <div class="project__tags">
                   <span class="project__tag">HTML5</span>
                   <span class="project__tag">CSS</span>
                   <span class="project__tag">JavaScript</span>
                 </div>
-                <a
-                  class="project__link"
-                  href="https://vertex-business-landing-page.vercel.app/"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  View project
-                  <svg viewBox="0 0 24 24">
-                    <path d="M5 12h14M13 6l6 6-6 6" />
-                  </svg>
-                </a>
+                <div class="project__links">
+                  <a
+                    class="project__link"
+                    href="https://vertex-business-landing-page.vercel.app/"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    View project
+                    <svg viewBox="0 0 24 24">
+                      <path d="M5 12h14M13 6l6 6-6 6" />
+                    </svg>
+                  </a>
+                  <a
+                    class="project__link project__link--ghost"
+                    href="https://github.com/Albee-Junior"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    GitHub
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77 5.44 5.44 0 003.5 8.55c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"
+                      />
+                    </svg>
+                  </a>
+                </div>
               </div>
             </article>
 
-            <!-- Analytics landing page -->
-            <article class="project reveal" style="--d: 240ms">
+            <!-- Project 6 — Orbis Analytics (featured) -->
+            <article
+              class="project project--featured reveal"
+              style="--d: 360ms"
+            >
               <div class="project__media">
                 <img
                   src="./assets/orbis.png"
-                  alt="A business analytics landing page"
+                  alt="Orbis Analytics landing page with interactive dashboard"
                   loading="lazy"
                   decoding="async"
                   onerror="
@@ -672,38 +869,74 @@
                     this.classList.add('img-fail');
                   "
                 />
-                <span class="project__status project__status--progress"
+                <span class="project__status project__status--shipped"
                   >Shipped</span
                 >
               </div>
               <div class="project__body">
-                <h3>Orbis Analytics Landing Page</h3>
+                <div class="project__meta">
+                  <span class="project__kind">Landing page + dashboard</span>
+                </div>
+                <h3>Orbis Analytics</h3>
                 <p>
-                  ORBIS is a fully responsive, single-page marketing website
-                  paired with an embedded, interactive analytics dashboard.
-                  Built with vanilla HTML, CSS, and JavaScript, with zero
-                  frameworks and zero build step. It is designed to feel like a
-                  premium fintech product: refined typography, subtle motion,
-                  and a dark, glassmorphic aesthetic.
+                  <strong>Problem:</strong> show that a marketing page can also
+                  carry an interactive product demo without a framework.
+                  <strong>Build:</strong> single-page marketing site paired with
+                  an embedded, interactive analytics dashboard — vanilla HTML,
+                  CSS and JavaScript, zero build step, dark glassmorphic
+                  aesthetic, fully responsive. <strong>Outcome:</strong> a
+                  premium-feeling fintech demo that loads instantly.
                 </p>
                 <div class="project__tags">
                   <span class="project__tag">HTML5</span>
                   <span class="project__tag">CSS</span>
                   <span class="project__tag">JavaScript</span>
+                  <span class="project__tag">Responsive</span>
                 </div>
-                <a
-                  class="project__link"
-                  href="https://orbis-landing-page-phi.vercel.app/"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  View project
-                  <svg viewBox="0 0 24 24">
-                    <path d="M5 12h14M13 6l6 6-6 6" />
-                  </svg>
-                </a>
+                <div class="project__links">
+                  <a
+                    class="project__link"
+                    href="https://orbis-landing-page-phi.vercel.app/"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    View project
+                    <svg viewBox="0 0 24 24">
+                      <path d="M5 12h14M13 6l6 6-6 6" />
+                    </svg>
+                  </a>
+                  <a
+                    class="project__link project__link--ghost"
+                    href="https://github.com/Albee-Junior"
+                    target="_blank"
+                    rel="noopener"
+                  >
+                    GitHub
+                    <svg viewBox="0 0 24 24">
+                      <path
+                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77 5.44 5.44 0 003.5 8.55c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"
+                      />
+                    </svg>
+                  </a>
+                </div>
               </div>
             </article>
+          </div>
+
+          <!-- Next up strip -->
+          <div class="projects__next reveal">
+            <span class="projects__next-label">Next up</span>
+            <ul class="projects__next-list">
+              <li>
+                <span class="next-pill">Component library <em>· idea</em></span>
+              </li>
+              <li>
+                <span class="next-pill">Auth starter <em>· learning</em></span>
+              </li>
+              <li>
+                <span class="next-pill">Chart kit <em>· exploring</em></span>
+              </li>
+            </ul>
           </div>
         </div>
       </section>
@@ -712,7 +945,7 @@
       <section class="journey section-pad" id="journey">
         <div class="container">
           <div class="section-head reveal">
-            <span class="eyebrow">Journey</span>
+            <span class="eyebrow">Experience &amp; learning</span>
             <h2 class="h-section">
               The path so far, <em>in honest steps.</em>
             </h2>
@@ -750,8 +983,7 @@
               <p>
                 React taught me to think in components and state, TypeScript
                 taught me to think in types and contracts, and Node.js taught me
-                that JavaScript runs on both sides — and that a server is just
-                another program.
+                that a server is just another program.
               </p>
             </li>
 
@@ -772,7 +1004,7 @@
               <h3>Docker, Git workflows &amp; DSA</h3>
               <p>
                 Getting comfortable with containers, cleaner Git and GitHub
-                habits, and practicing data structures and algorithms to think
+                habits, and practising data structures and algorithms to think
                 more clearly about code.
               </p>
             </li>
@@ -832,50 +1064,97 @@
               </h2>
 
               <p class="lead" style="margin-top: 18px">
-                Open to internships, junior roles and collaborations. If you're
-                hiring, mentoring, or learning too — say hi. I reply within a
-                day.
+                Whether you're hiring a junior frontend developer, need a
+                website built properly, or want to collaborate — pick the
+                fastest way to reach me.
               </p>
 
-              <div class="contact__links">
+              <div class="contact__audience">
+                <div class="audience">
+                  <strong>Hiring?</strong>
+                  <span
+                    >I can contribute to frontend teams immediately with React,
+                    TypeScript and CSS.</span
+                  >
+                </div>
+                <div class="audience">
+                  <strong>Freelance?</strong>
+                  <span
+                    >Landing pages, business sites, redesigns and responsive
+                    fixes.</span
+                  >
+                </div>
+                <div class="audience">
+                  <strong>Collaborate?</strong>
+                  <span
+                    >I'm building full-stack apps and always open to learning
+                    with others.</span
+                  >
+                </div>
+              </div>
+
+              <div class="contact__primary">
                 <a
-                  class="contact__link"
+                  class="contact__cta"
                   href="https://wa.me/23355661872"
                   target="_blank"
                   rel="noopener"
                 >
-                  <span class="contact__link-icon" aria-hidden="true">
+                  <span class="contact__cta-icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24">
                       <path
                         d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"
                       />
                     </svg>
                   </span>
-                  <span>
-                    <strong>WhatsApp</strong>
+                  <span class="contact__cta-text">
+                    <strong>WhatsApp — fastest reply</strong>
                     <span>+233 55 661 872</span>
                   </span>
+                  <svg
+                    class="contact__cta-arrow"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
                 </a>
 
-                <a
-                  class="contact__link"
-                  href="mailto:albertamedzi646@email.com"
-                >
-                  <span class="contact__link-icon" aria-hidden="true">
+                <a class="contact__cta" href="mailto:albertamedzi646@email.com">
+                  <span class="contact__cta-icon" aria-hidden="true">
                     <svg viewBox="0 0 24 24">
                       <rect x="2" y="4" width="20" height="16" rx="2" />
                       <path d="M22 6l-10 7L2 6" />
                     </svg>
                   </span>
-                  <span>
-                    <strong>Email</strong>
+                  <span class="contact__cta-text">
+                    <strong>Email — for briefs &amp; CVs</strong>
                     <span>albertamedzi646@email.com</span>
                   </span>
+                  <svg
+                    class="contact__cta-arrow"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
                 </a>
 
+                <button class="contact__copy" id="copyEmail" type="button">
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" />
+                    <path
+                      d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"
+                    />
+                  </svg>
+                  Copy email address
+                </button>
+              </div>
+
+              <div class="contact__links">
                 <a
                   class="contact__link"
-                  href="https://github.com/"
+                  href="https://github.com/Albee-Junior"
                   target="_blank"
                   rel="noopener"
                 >
@@ -888,7 +1167,7 @@
                   </span>
                   <span>
                     <strong>GitHub</strong>
-                    <span>github.com/albertamedzi</span>
+                    <span>github.com/Albee-Junior</span>
                   </span>
                 </a>
 
@@ -909,9 +1188,7 @@
                   </span>
                   <span>
                     <strong>LinkedIn</strong>
-                    <span
-                      >https://www.linkedin.com/in/albert-amedzi-92a363343/</span
-                    >
+                    <span>linkedin.com/in/albert-amedzi</span>
                   </span>
                 </a>
               </div>
@@ -956,7 +1233,7 @@
                 <textarea
                   id="cfMsg"
                   name="message"
-                  placeholder="Tell me what you're building — or what you're learning."
+                  placeholder="Tell me what you need — a site, a hire, a collaboration."
                   required
                 ></textarea>
                 <div class="err" id="errMsg">
@@ -968,8 +1245,9 @@
                 Send message
               </button>
 
-              <div class="contact-form__success" id="cfSuccess">
-                ✓ Message sent — I'll reply within 24 hours.
+              <div class="contact-form__success" id="cfSuccess" role="status">
+                ✓ Message ready — your email client should open. I reply within
+                24 hours.
               </div>
             </form>
           </div>
@@ -988,12 +1266,13 @@
               </span>
               <span class="brand__text">
                 <strong>Albert Amedzi</strong>
-                <span>Fullstack in progress</span>
+                <span>Frontend Developer</span>
               </span>
             </a>
             <p>
-              Built by hand with HTML, CSS and vanilla JavaScript — no
-              frameworks, no build step, just the fundamentals.
+              Hand-built with HTML, CSS and vanilla JavaScript — no frameworks,
+              no build step, just the fundamentals. React, TypeScript and
+              Node.js work lives in the projects above.
             </p>
           </div>
 
@@ -1002,8 +1281,8 @@
             <ul>
               <li><a href="#about">About</a></li>
               <li><a href="#skills">Skills</a></li>
+              <li><a href="#services">Services</a></li>
               <li><a href="#projects">Projects</a></li>
-              <li><a href="#journey">Journey</a></li>
             </ul>
           </div>
 
@@ -1033,7 +1312,10 @@
         </div>
 
         <div class="footer__bottom">
-          <span>© 2025 Albert Amedzi. Still learning, still building.</span>
+          <span
+            >© 2025 Albert Amedzi. Junior frontend developer, building in
+            public.</span
+          >
           <span class="footer__note">Photography via Unsplash</span>
           <div class="footer__social">
             <a
@@ -1073,10 +1355,12 @@
       </div>
     </footer>
 
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
     <script>
       /* ============================================================
-     UTILITIES
-     ============================================================ */
+         UTILITIES
+         ============================================================ */
       const $ = (sel, ctx = document) => ctx.querySelector(sel);
       const $$ = (sel, ctx = document) => Array.from(ctx.querySelectorAll(sel));
       const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
@@ -1095,7 +1379,6 @@
           cb(1);
           return;
         }
-
         const io = new IntersectionObserver(
           (entries) => {
             entries.forEach((entry) => {
@@ -1111,16 +1394,25 @@
           },
           { threshold: 0.25 },
         );
-
         io.observe(el);
       }
 
+      function showToast(msg) {
+        const t = $("#toast");
+        if (!t) return;
+        t.textContent = msg;
+        t.classList.add("show");
+        clearTimeout(t._tid);
+        t._tid = setTimeout(() => t.classList.remove("show"), 2600);
+      }
+
       /* ============================================================
-     THEME TOGGLE
-     ============================================================ */
+         THEME TOGGLE
+         ============================================================ */
       (function themeToggle() {
         const root = document.documentElement;
         const btn = $("#themeToggle");
+        if (!btn) return;
         const stored = localStorage.getItem("theme");
         const prefersLight = window.matchMedia(
           "(prefers-color-scheme: light)",
@@ -1131,11 +1423,8 @@
           localStorage.setItem("theme", theme);
         }
 
-        if (stored) {
-          setTheme(stored);
-        } else {
-          setTheme(prefersLight ? "light" : "dark");
-        }
+        if (stored) setTheme(stored);
+        else setTheme(prefersLight ? "light" : "dark");
 
         btn.addEventListener("click", () => {
           const current = root.getAttribute("data-theme");
@@ -1144,12 +1433,19 @@
       })();
 
       /* ============================================================
-     1. NAVIGATION
-     ============================================================ */
+         1. NAVIGATION
+         ============================================================ */
       (function navigation() {
         const nav = $("#nav");
         const toggle = $("#navToggle");
         const links = $("#navLinks");
+        if (!nav || !toggle || !links) return;
+
+        function close() {
+          nav.classList.remove("nav--open");
+          toggle.setAttribute("aria-expanded", "false");
+          document.body.classList.remove("is-locked");
+        }
 
         toggle.addEventListener("click", () => {
           const open = nav.classList.toggle("nav--open");
@@ -1158,34 +1454,30 @@
         });
 
         $$("a", links).forEach((a) => {
-          a.addEventListener("click", () => {
-            nav.classList.remove("nav--open");
-            toggle.setAttribute("aria-expanded", "false");
-            document.body.classList.remove("is-locked");
-          });
+          a.addEventListener("click", close);
         });
 
         document.addEventListener("keydown", (e) => {
-          if (e.key === "Escape" && nav.classList.contains("nav--open")) {
-            nav.classList.remove("nav--open");
-            toggle.setAttribute("aria-expanded", "false");
-            document.body.classList.remove("is-locked");
-          }
+          if (e.key === "Escape" && nav.classList.contains("nav--open"))
+            close();
+        });
+
+        document.addEventListener("click", (e) => {
+          if (!nav.classList.contains("nav--open")) return;
+          if (!nav.contains(e.target)) close();
         });
       })();
 
       /* ============================================================
-     2. SCROLL REVEAL
-     ============================================================ */
+         2. SCROLL REVEAL
+         ============================================================ */
       (function reveal() {
         const els = $$(".reveal");
         if (!els.length) return;
-
         if (prefersReduced) {
           els.forEach((e) => e.classList.add("in"));
           return;
         }
-
         const io = new IntersectionObserver(
           (entries) => {
             entries.forEach((entry) => {
@@ -1197,19 +1489,30 @@
           },
           { threshold: 0.08, rootMargin: "0px 0px -50px 0px" },
         );
-
         els.forEach((el) => io.observe(el));
       })();
 
       /* ============================================================
-     3. COUNTERS
-     ============================================================ */
+         3. COUNTERS — robust, values already in HTML
+         ============================================================ */
       (function counters() {
         $$("[data-count]").forEach((el) => {
           const target = parseFloat(el.dataset.count);
           const suffix = el.dataset.suffix || "";
           const prefix = el.dataset.prefix || "";
           const decimals = parseInt(el.dataset.decimals || "0", 10);
+          if (!isFinite(target)) return;
+
+          // Keep the initial content visible in case JS/IO fails.
+          el.textContent =
+            prefix +
+            target.toLocaleString("en-US", {
+              minimumFractionDigits: decimals,
+              maximumFractionDigits: decimals,
+            }) +
+            suffix;
+
+          if (prefersReduced) return;
 
           animateOnView(
             el,
@@ -1223,27 +1526,28 @@
                 }) +
                 suffix;
             },
-            1600,
+            1400,
           );
         });
       })();
 
       /* ============================================================
-     4. HERO — 3D SKILL SPHERE
-     ============================================================ */
+         4. HERO — 3D SKILL SPHERE
+         ============================================================ */
       (function skillSphere() {
         const canvas = $("#skillSphere");
         if (!canvas) return;
         const ctx = canvas.getContext("2d");
+        if (!ctx) return;
 
         const SKILLS = [
           { name: "JavaScript", status: "core" },
           { name: "TypeScript", status: "core" },
           { name: "React", status: "core" },
-          { name: "Node.js", status: "core" },
           { name: "HTML", status: "core" },
           { name: "CSS", status: "core" },
           { name: "Tailwind CSS", status: "core" },
+          { name: "Node.js", status: "core" },
           { name: "Express", status: "learning" },
           { name: "REST API", status: "learning" },
           { name: "SQL", status: "learning" },
@@ -1293,7 +1597,6 @@
 
         function draw(now) {
           if (!visible) return;
-
           ctx.clearRect(0, 0, W, H);
 
           const time = now;
@@ -1344,9 +1647,7 @@
             const z1 = -p.x * sinY + p.z * cosY;
             const y1 = p.y * cosX - z1 * sinX;
             const z2 = p.y * sinX + z1 * cosX;
-
             const persp = FOV / (FOV + z2 * R);
-
             return {
               x: cx + x1 * R * persp,
               y: cy + y1 * R * persp,
@@ -1364,14 +1665,12 @@
             const t = (it.z + 1) * 0.5;
             const alpha = 0.16 + t * 0.84;
             const size = base * it.s * (0.85 + t * 0.38);
-
             let rgb;
             if (it.skill.status === "core") {
               rgb = isLight ? "59, 107, 255" : "91, 140, 255";
             } else {
               rgb = isLight ? "15, 185, 128" : "61, 255, 176";
             }
-
             ctx.font = `600 ${size.toFixed(1)}px "JetBrains Mono", monospace`;
             ctx.textAlign = "center";
             ctx.textBaseline = "middle";
@@ -1427,8 +1726,8 @@
       })();
 
       /* ============================================================
-     5. TERMINAL TYPING
-     ============================================================ */
+         5. TERMINAL TYPING
+         ============================================================ */
       (function terminalTyping() {
         const container = $("#terminalLines");
         if (!container) return;
@@ -1436,32 +1735,32 @@
         const LINES = [
           { t: "const albert: Developer = {", c: "kw" },
           { t: "  age: 20,", c: "plain" },
-          { t: "  role: 'fullstack developer (in progress)',", c: "str" },
+          { t: "  role: 'junior frontend developer',", c: "str" },
           {
-            t: "  knows: ['HTML', 'CSS', 'JavaScript', 'TypeScript', 'React', 'Tailwind CSS', 'Node.js'],",
+            t: "  stack: ['React', 'TypeScript', 'JavaScript', 'Tailwind CSS'],",
             c: "str",
           },
           {
-            t: "  learning: ['Express', 'REST', 'SQL', 'PostgreSQL', 'Docker', 'DSA'],",
+            t: "  also: ['Node.js', 'Express', 'SQL', 'PostgreSQL'],",
             c: "str",
           },
           { t: "};", c: "kw" },
           { t: "", c: "plain" },
-          { t: "albert.buildEveryDay();", c: "kw" },
+          { t: "albert.shipRealProjects();", c: "kw" },
         ];
-
-        if (prefersReduced) {
-          container.innerHTML = LINES.map(
-            (l) => `<div class="tl tl--${l.c}">${escapeHtml(l.t)}</div>`,
-          ).join("");
-          return;
-        }
 
         function escapeHtml(str) {
           return str
             .replace(/&/g, "&amp;")
             .replace(/</g, "&lt;")
             .replace(/>/g, "&gt;");
+        }
+
+        if (prefersReduced) {
+          container.innerHTML = LINES.map(
+            (l) => `<div class="tl tl--${l.c}">${escapeHtml(l.t)}</div>`,
+          ).join("");
+          return;
         }
 
         const caret = document.createElement("span");
@@ -1483,11 +1782,9 @@
           if (!currentSpan) {
             const lineEl = document.createElement("div");
             lineEl.className = "tl tl--" + line.c;
-
             currentSpan = document.createElement("span");
             lineEl.appendChild(currentSpan);
             lineEl.appendChild(caret);
-
             container.appendChild(lineEl);
           }
 
@@ -1507,20 +1804,13 @@
       })();
 
       /* ============================================================
-     6. SKILL BARS
-     ============================================================ */
-      (function skillBars() {
-        const section = $("#skills");
-        const fills = $$(".skill__fill");
+         6. SKILL BARS — removed (replaced by labels)
+         ============================================================ */
+      (function aboutFloatBar() {
         const floats = $$(".about__float-bar span");
-        if (!section || !fills.length) return;
+        if (!floats.length) return;
 
         function run() {
-          fills.forEach((f, i) => {
-            setTimeout(() => {
-              f.style.width = (f.dataset.level || 0) + "%";
-            }, i * 65);
-          });
           floats.forEach((f) => {
             f.style.width = (f.dataset.fill || 0) + "%";
           });
@@ -1531,6 +1821,8 @@
           return;
         }
 
+        const about = $("#about");
+        if (!about) return;
         const io = new IntersectionObserver(
           (entries) => {
             entries.forEach((entry) => {
@@ -1541,13 +1833,12 @@
           },
           { threshold: 0.18 },
         );
-
-        io.observe(section);
+        io.observe(about);
       })();
 
       /* ============================================================
-     7. PRACTICE LOG GRID
-     ============================================================ */
+         7. PRACTICE LOG GRID
+         ============================================================ */
       (function practiceLog() {
         const grid = $("#logGrid");
         if (!grid) return;
@@ -1565,7 +1856,6 @@
 
             let level =
               v < 0.22 ? 0 : v < 0.42 ? 1 : v < 0.62 ? 2 : v < 0.82 ? 3 : 4;
-
             if (d === 0 || d === 6) level = Math.max(0, level - 2);
             if (w === 0) level = Math.min(level, 2);
 
@@ -1593,13 +1883,42 @@
           },
           { threshold: 0.2 },
         );
-
         io.observe(grid);
       })();
 
       /* ============================================================
-     8. CONTACT FORM
-     ============================================================ */
+         8. COPY EMAIL
+         ============================================================ */
+      (function copyEmail() {
+        const btn = $("#copyEmail");
+        if (!btn) return;
+        const email = "albertamedzi646@email.com";
+
+        btn.addEventListener("click", async () => {
+          try {
+            if (navigator.clipboard && window.isSecureContext) {
+              await navigator.clipboard.writeText(email);
+            } else {
+              const ta = document.createElement("textarea");
+              ta.value = email;
+              ta.setAttribute("readonly", "");
+              ta.style.position = "fixed";
+              ta.style.opacity = "0";
+              document.body.appendChild(ta);
+              ta.select();
+              document.execCommand("copy");
+              document.body.removeChild(ta);
+            }
+            showToast("Email copied — " + email);
+          } catch {
+            showToast("Copy failed — please copy manually");
+          }
+        });
+      })();
+
+      /* ============================================================
+         9. CONTACT FORM
+         ============================================================ */
       (function contactForm() {
         const form = $("#contactForm");
         if (!form) return;
@@ -1607,12 +1926,10 @@
         const name = $("#cfName");
         const email = $("#cfEmail");
         const msg = $("#cfMsg");
-
         const errName = $("#errName");
         const errEmail = $("#errEmail");
         const errMsg = $("#errMsg");
         const success = $("#cfSuccess");
-
         const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
         function setErr(input, errEl, show) {
@@ -1648,17 +1965,16 @@
 
           const btn = form.querySelector('button[type="submit"]');
           const original = btn.textContent;
-
           btn.disabled = true;
-          btn.textContent = "Sending…";
+          btn.textContent = "Preparing email…";
 
-          /* Open default mail client with prefilled subject/body */
           const subject = encodeURIComponent(
             `Portfolio contact from ${name.value.trim()}`,
           );
           const body = encodeURIComponent(
             `${msg.value.trim()}\n\n— ${name.value.trim()} (${email.value.trim()})`,
           );
+
           window.location.href = `mailto:albertamedzi646@email.com?subject=${subject}&body=${body}`;
 
           setTimeout(() => {
@@ -1672,8 +1988,8 @@
       })();
 
       /* ============================================================
-     9. TICKER — duplicate content
-     ============================================================ */
+         10. TICKER — duplicate content
+         ============================================================ */
       (function ticker() {
         const track = $("#tickerTrack");
         if (!track) return;
@@ -1682,18 +1998,16 @@
       })();
 
       /* ============================================================
-     10. SMOOTH ANCHOR FALLBACK
-     ============================================================ */
+         11. SMOOTH ANCHOR FALLBACK
+         ============================================================ */
       (function smoothAnchors() {
         if ("scrollBehavior" in document.documentElement.style) return;
-
         $$('a[href^="#"]').forEach((a) => {
           a.addEventListener("click", (e) => {
             const id = a.getAttribute("href");
             if (!id || id === "#") return;
             const target = document.querySelector(id);
             if (!target) return;
-
             e.preventDefault();
             const top =
               target.getBoundingClientRect().top + window.scrollY - 80;
