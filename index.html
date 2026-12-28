@@ -1313,8 +1313,8 @@
 
         <div class="footer__bottom">
           <span
-            >© 2025 Albert Amedzi. Junior frontend developer, building in
-            public.</span
+            >© <span id="currentYear"></span> Albert Amedzi. Junior frontend
+            developer, building in public.</span
           >
           <span class="footer__note">Photography via Unsplash</span>
           <div class="footer__social">
@@ -1361,6 +1361,9 @@
       /* ============================================================
          UTILITIES
          ============================================================ */
+      document.getElementById("currentYear").textContent =
+        new Date().getFullYear();
+
       const $ = (sel, ctx = document) => ctx.querySelector(sel);
       const $$ = (sel, ctx = document) => Array.from(ctx.querySelectorAll(sel));
       const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
