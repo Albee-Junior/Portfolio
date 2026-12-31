@@ -150,8 +150,8 @@ img.img-fail {
   background: linear-gradient(135deg, #131a2c 0%, #0d1220 100%);
   min-height: 100%;
 }
-[data-theme="light"] img.img-fail {
-  background: linear-gradient(135deg, #dfe4f5 0%, #c8cfe8 100%);
+[data-theme="dark"] img.globe-code {
+  filter: invert(1);
 }
 
 ::-webkit-scrollbar {
